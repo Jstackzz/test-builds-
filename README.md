@@ -3,20 +3,20 @@
 Test versions of [MK3D Online](https://github.com/Jstackzz/MK-3D-rollback)'s games. A test build changes a game to
 try something out before it ever reaches everyone. It is not an update for MK3D Online: keep it in a folder of its own.
 
-## Test 33 (MK3D Online 1.0.22)
+## Test 34 (MK3D Online 1.0.22)
 
 Download it from [Releases](https://github.com/Jstackzz/test-builds-/releases).
 
 This test version has **no matchmaking** and never connects to the MK3D server. Train on your own, or play a friend
 straight from your PC to theirs with **Direct match**: no server, no VPN. All three games are in it.
 
-New in test 33, Frost in Deadly Alliance:
+New in test 34, Frost in Deadly Alliance:
 
 - **Frost's slide** (back, down, forward + 4) can't be used once the opponent is in a combo of **2 or more hits**. Hits count from when the opponent was last free (standing, crouching, walking, attacking or blocking), across knockdowns they can't tech roll out of: the slide's own knockdown is one of them. Landing from a knockdown they could tech roll out of ends the combo, rolled or not. A slide pressed in a combo of 2 or more hits gives her plain 4 instead. At 0 or 1 hit it comes out as always.
-- **Her Ground Freeze** (down, back + 3) works as in the Xbox game again: MK3D Online held it back from the third hit of a combo, counted across knockdowns. The game's own limit stays: it can't come out once the opponent's combo has 3 hits since their last knockdown.
+- **Her Ground Freeze** (down, back + 3) **has no limit any more**: it comes out at any number of hits. MK3D Online held it back from the third hit of a combo, and the Xbox game itself refused it once the opponent's combo had 3 hits since their last knockdown: test 34 takes both away (test 33 still had the Xbox game's own).
 - The other rules against infinites are as in MK3D Online: Bo' Rai Cho's Puke Puddle, Drahmin's Ground Smash and Sonya's Kiss of Death.
 - Everything else in the three games is MK3D Online 1.0.22's: every fighter, costume and arena unlocked, and Deadly
-  Alliance's looks and costume buttons. Test 33 plays only other copies of test 33.
+  Alliance's looks and costume buttons. Test 34 plays only other copies of test 34.
 
 Also in it:
 
